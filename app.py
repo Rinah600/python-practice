@@ -237,6 +237,7 @@ if is_valid:
 else:
     print("Login invalid. Redirect to form.")'''
     
+  
 #random module
 '''import random
 
@@ -441,7 +442,7 @@ labrador.eat()'''
 
 #polymorphism means a single method can be used to carryout different operations. forexaple + can be used to add two numbers or join two strings.
 
-class Vehicle:
+'''class Vehicle:
     name = "My Vehicle"
     def __init__(self, name):
         self.name = name
@@ -450,4 +451,92 @@ vitz = Vehicle("vitz")
 print(vitz.name)
 
 rav4 = Vehicle("rav4")
-print(rav4.name)
+print(rav4.name)'''
+
+
+'''class Student:
+
+    def __init__(self, student_id, name, age, course):
+        self.student_id = student_id
+        self.name = name
+        self.age = age
+        self.course = course
+
+    def display_details(self):
+        print("Student ID:", self.student_id)
+        print("Name:", self.name)
+        print("Age:", self.age)
+        print("Course:", self.course)
+student1 = Student(101, "Rinah", 22, "Computer Science")
+
+student1.display_details()'''
+
+'''class Person:
+    def __init__(self, fname, lname):
+        self.firstname = fname
+        self.lastname = lname
+    # def __str__(self):
+    #     return f"{self.firstname} {self.lastname}"
+    def print_name(self):
+        print (self.firstname, self.lastname)
+
+        
+        
+person1 = Person("Rinah", "Namanya")
+print(person1)'''
+
+'''class Student(Person):
+    def __init__(self, fname, lname):
+        Person.__init__(self, fname, lname)
+x =Student("Rinah", "Namanya")
+x.print_name()'''
+
+#using super()
+'''class Student(Person):
+    def __init__(self, fname, lname, year):
+        super().__init__(fname, lname)
+        self.graduation_year = year
+    def welcome(self):
+        print("Welcome", self.firstname, self.lastname, "to the year", self.graduation_year)       
+x = Student("Rinah", "Namanya", 2027)
+x.welcome()'''
+
+'''class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self._age = age
+        
+    def get_age(self):
+        return self._age
+    def set_age(self, age):
+        if age > 0:
+            self._age = age
+        else:
+            print("Age must be positive")
+p1 = Person("Rinah", 23)
+print (p1.get_age())
+
+p1.set_age(26)
+print (p1.get_age())'''
+
+'''class ScoreBoard:
+    def __init___(self, score):
+        self.__score = score
+    def get_score(self):
+        return self.__score
+s1 = ScoreBoard(0)
+print(s1.get_score())
+
+class ScoreBoard:
+  def __init__(self, score):
+    self.__score = score
+
+  def get_score(self):
+    return self.__score
+
+# Create an object
+s1 = ScoreBoard(0)
+
+# Print the score
+print(s1.get_score())'''
+    

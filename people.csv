@@ -1,3 +1,12 @@
 Name,   Age, Profession
 Jack,   23,  Doctor
 Miller, 22,  Engineer
+
+def update_student():
+    reg_number = input("Enter registration number of student to update: ")
+
+    for student in students:
+        if reg_number == student.keys():
+        return student
+    else:
+        print("Student not found!")
