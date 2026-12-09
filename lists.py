@@ -45,7 +45,11 @@ while i < len(tropical):
 #print(fruits)
 
 #joining two lists
-x = [1,2,3,4,5]
-y = ['banana', 'apple', 'mango']
-z = x + y
-print(z)
+list1 = [1,2,3,4,5]
+list2 = ['banana', 'apple', 'mango']
+#z = list1 + list2
+for x in list1:
+    list2.append(x)
+    list1.extend(list2)
+    print(list2)
+    
