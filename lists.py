@@ -22,16 +22,25 @@ else:
     
     
 #looping through a list 
-tropical = ("mango", "pineapple", "papaya")
+tropical = ["mango", "apple","pineapple", "papaya"]
 '''for x in tropical:
   print(x) '''
   
 #looping through items in a list by referring to their indexes
-for i in range(len(tropical)):
+'''for i in range(len(tropical)):
     print(tropical[1])
     
  #while loop to go through all the index numbers
 i = 0
 while i < len(tropical):
   print(tropical[i])
-  i = i + 1
+  i = i + 1'''
+#fruits  = tropical.copy() #copy() is used to copy items of one list to another
+#fruits  = list(tropical) #also used to copy items in one list to another
+fruits  = tropical[:] #also used to copy items in one list to another
+#tropical.sort()
+#tropical.sort(reverse=True) #sort the list in descending order
+tropical.reverse() #starts from the last item in the list
+
+print(fruits)
+
