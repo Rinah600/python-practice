@@ -29,3 +29,9 @@ tropical = ("mango", "pineapple", "papaya")
 #looping through items in a list by referring to their indexes
 for i in range(len(tropical)):
     print(tropical[1])
+    
+ #while loop to go through all the index numbers
+i = 0
+while i < len(tropical):
+  print(tropical[i])
+  i = i + 1
