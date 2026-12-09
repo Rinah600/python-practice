@@ -70,14 +70,39 @@ def view_students():
 
 
 # Update student
+
+
 def update_student():
     reg_number = input("Enter registration number of student to update: ")
 
     for student in students:
-        if reg_number == student.keys():
+        if reg_number == student['registration_number']:
+
+            print("\nStudent found!")
             print(student)
-    else:
-        print("Student not found!")
+
+            print("\nEnter new details (press Enter to keep the current value)")
+
+            name = input(f"Enter new name [{student['name']}]: ")
+            course = input(f"Enter new course [{student['course']}]: ")
+            year = input(f"Enter new year [{student['year']}]: ")
+
+            if name:
+                student['name'] = name
+
+            if course:
+                student['course'] = course
+
+            if year:
+                student['year'] = year
+
+            print("\nStudent updated successfully!")
+            print(student)
+            return
+
+    print("Student not found!")
+
+
 
 
 # Function to delete a student
